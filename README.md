@@ -49,7 +49,10 @@ Architekturentscheidungen sind als [ADRs](https://github.com/obabaikin/ledger-la
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)  ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway)  ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)  ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis)
 
 **DevOps & Cloud**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)  ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions)  ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins)  ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes)  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)  ![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazonaws)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)  ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions)  ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins)  ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes)  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)  ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform)
+
+**AWS (Serverless)**  
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge)  ![DynamoDB](https://img.shields.io/badge/DynamoDB-FF9900?style=for-the-badge)  ![EventBridge](https://img.shields.io/badge/EventBridge_Scheduler-FF9900?style=for-the-badge)  ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=for-the-badge)  ![SNS](https://img.shields.io/badge/SNS-FF9900?style=for-the-badge)  ![SSM](https://img.shields.io/badge/SSM_Parameter_Store-FF9900?style=for-the-badge)  ![S3](https://img.shields.io/badge/S3-FF9900?style=for-the-badge)  ![IAM OIDC](https://img.shields.io/badge/IAM_(GitHub_OIDC)-FF9900?style=for-the-badge)
 
 ---
 
