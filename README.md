@@ -26,18 +26,16 @@ tests with Testcontainers.
 
 Java 25 · Spring Boot 4 · Kafka · PostgreSQL · Testcontainers · k3s · Helm · Flux · Prometheus · Terraform
 
-**DE:** Eine Bank, die nie stillsteht: über 100K Konten und eine Last, die dem Tagesverlauf folgt:
-von Mitternacht bis 6 Uhr 200 Überweisungen pro Sekunde, tagsüber 300–800 in Schritten von 100.
-Jede Stunde wird centgenau abgeglichen – auch bei Abstürzen, Deployments und Lastspitzen.
+**DE:** Ereignisgesteuertes Hauptbuch mit doppelter Buchführung, läuft seit dem 16. November 2026 rund um die Uhr unter Last.
 
-- Läuft seit 16. Nov. 2026 rund um die Uhr: über 900M Überweisungen, über 9 Mrd. € bewegt,
-  die Gesamtsumme der Bank von 1,1 Mrd. € centgenau unverändert
-- 30-Tage-SLOs, live gemessen: 99,99 % der Anfragen beantwortet (Ziel 99,9 %),
-  99,997 % der Überweisungen innerhalb von 3 s gebucht (Ziel 95 %)
-- Besucher können die Last für bis zu 30 s auf 900–2.000/s erhöhen oder das Hauptbuch
-  abschießen – die nächste Stunde muss trotzdem aufgehen
-- Deployments über Flux ohne Wartungsfenster, automatischer Rollback bei Regression
-
+- **Über 900 Mio. Überweisungen**
+- **100.000+ Konten** · 30 % der Überweisungen gehen an 5 Hot Accounts
+- **200–800 Überweisungen/s** rund um die Uhr, Lastspitzen durch Besucher bis 2.000/s
+- **p50 110 ms / p99 400 ms** von der Annahme bis zur Buchung (24 h)
+- **99,99 %** Verfügbarkeit · **99,997 %** innerhalb von 3 s gebucht (30 Tage; SLO 99,9 % / 95 %)
+- **0 Differenzen**: Jeder stündliche Abgleich ging auf, auch bei Abstürzen und Deployments
+- **25 ADRs** · Deployments ohne Ausfallzeit · automatischer Rollback
+  
 🔧 Java 25, Kotlin, Spring Boot 4, Kafka, PostgreSQL, Flyway, Testcontainers, k3s, Helm, Flux,
 Prometheus, Alertmanager, Terraform, GitHub Actions · *next:* Grafana, property-based testsuns
 
