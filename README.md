@@ -14,19 +14,17 @@ tests with Testcontainers.
 
 ## [Ledger Lab](https://github.com/obabaikin/ledger-lab) · live: [ledger-lab.de](https://ledger-lab.de)
 
-**EN:** A bank that never stops: 100K+ accounts and a load that follows the day: 200 transfers/s
-from midnight to 6:00 (Berlin time), then 300–800/s in steps of 100. Every hour is reconciled
-to the cent (the books, the bank's events and what the clients were told) through crashes,
-deploys and load spikes.
+**EN:** Event-driven double-entry ledger, running 24/7 under load since 16 Nov 2026.
 
-- Running 24/7 since 16 Nov 2026: 900M+ transfers, €9+ billion moved,
-  the bank's total of €1.1 billion unchanged to the cent
-- 30-day SLOs, measured live: 99.99 % of requests answered (target 99.9 %),
-  99.997 % of transfers posted within 3 s (target 95 %)
-- Visitors can push the load to 900–2,000/s for up to 30 s or kill the ledger;
-  the next hour must still balance
-- Deploys via Flux without a maintenance window, automatic rollback on regression;
-  25 [ADRs](https://github.com/obabaikin/ledger-lab/tree/main/docs/adr) with trade-offs
+- **900M+ transfers**
+- **100K+** accounts · **30%** of transactions to 5 hot accounts
+- **200–800 transfers/s** around the clock, visitor spikes up to 2,000/s
+- **p50 110 ms / p99 400 ms** from acceptance to posting (24 h)
+- **99.99 %** availability · **99.997 %** posted within 3 s (30 days; SLO 99.9 % / 95 %)
+- **0 discrepancies**: every hourly reconciliation balanced through crashes and deploys
+- **25 ADRs** · deploys without downtime · automatic rollback
+
+Java 25 · Spring Boot 4 · Kafka · PostgreSQL · Testcontainers · k3s · Helm · Flux · Prometheus · Terraform
 
 **DE:** Eine Bank, die nie stillsteht: über 100K Konten und eine Last, die dem Tagesverlauf folgt:
 von Mitternacht bis 6 Uhr 200 Überweisungen pro Sekunde, tagsüber 300–800 in Schritten von 100.
