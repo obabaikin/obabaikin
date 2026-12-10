@@ -12,25 +12,36 @@ tests with Testcontainers.
 
 ## 🚧 Aktuelles Projekt / Current project
 
-### [Ledger Lab](https://github.com/obabaikin/ledger-lab)
+## [Ledger Lab](https://github.com/obabaikin/ledger-lab) · live: [ledger-lab.de](https://ledger-lab.de)
 
-**EN:** An event-driven double-entry ledger built to answer one question properly: *how do you prove no money
-was lost or duplicated when consumers crash?* A load generator plays the bank's clients, the gateway takes
-transfers with idempotency keys through a transactional outbox into Kafka, the ledger posts them
-idempotently in PostgreSQL, and every run ends with a verdict from cross-checking what the clients were told,
-what the gateway accepted, what Kafka carried and what the ledger posted.
-Design decisions are written up as [ADRs](https://github.com/obabaikin/ledger-lab/tree/main/docs/adr).
+**EN:** A bank that never stops: 100K+ accounts and a load that follows the day: 200 transfers/s
+from midnight to 6:00 (Berlin time), then 300–800/s in steps of 100. Every hour is reconciled
+to the cent (the books, the bank's events and what the clients were told) through crashes,
+deploys and load spikes.
 
-**DE:** Ein ereignisgesteuertes Hauptbuch mit doppelter Buchführung, gebaut, um eine Frage gründlich zu
-beantworten: *Wie beweist man, dass kein Geld verloren geht oder doppelt gebucht wird, wenn Consumer abstürzen?*
-Ein Lastgenerator spielt die Kunden der Bank, das Gateway nimmt Überweisungen mit Idempotenzschlüsseln an und
-leitet sie über einen Transactional Outbox an Kafka weiter, das Hauptbuch bucht sie idempotent in PostgreSQL,
-und jeder Lauf endet mit einem Urteil aus dem Abgleich: was den Kunden geantwortet wurde, was das Gateway
-angenommen hat, was durch Kafka lief und was das Hauptbuch gebucht hat.
-Architekturentscheidungen sind als [ADRs](https://github.com/obabaikin/ledger-lab/tree/main/docs/adr) dokumentiert.
+- Running 24/7 since 16 Nov 2026: 900M+ transfers, €9+ billion moved,
+  the bank's total of €1.1 billion unchanged to the cent
+- 30-day SLOs, measured live: 99.99 % of requests answered (target 99.9 %),
+  99.997 % of transfers posted within 3 s (target 95 %)
+- Visitors can push the load to 900–2,000/s for up to 30 s or kill the ledger;
+  the next hour must still balance
+- Deploys via Flux without a maintenance window, automatic rollback on regression;
+  25 [ADRs](https://github.com/obabaikin/ledger-lab/tree/main/docs/adr) with trade-offs
 
-🔧 **Kotlin**, **Spring Boot 4**, **Apache Kafka**, **PostgreSQL**, **Flyway**, **Testcontainers**,
-**Coroutines**, **OpenAPI**, **GitHub Actions** · *next:* Kubernetes (k3s, Helm), Prometheus/Grafana, chaos runs
+**DE:** Eine Bank, die nie stillsteht: über 100K Konten und eine Last, die dem Tagesverlauf folgt:
+von Mitternacht bis 6 Uhr 200 Überweisungen pro Sekunde, tagsüber 300–800 in Schritten von 100.
+Jede Stunde wird centgenau abgeglichen – auch bei Abstürzen, Deployments und Lastspitzen.
+
+- Läuft seit 16. Nov. 2026 rund um die Uhr: über 900M Überweisungen, über 9 Mrd. € bewegt,
+  die Gesamtsumme der Bank von 1,1 Mrd. € centgenau unverändert
+- 30-Tage-SLOs, live gemessen: 99,99 % der Anfragen beantwortet (Ziel 99,9 %),
+  99,997 % der Überweisungen innerhalb von 3 s gebucht (Ziel 95 %)
+- Besucher können die Last für bis zu 30 s auf 900–2.000/s erhöhen oder das Hauptbuch
+  abschießen – die nächste Stunde muss trotzdem aufgehen
+- Deployments über Flux ohne Wartungsfenster, automatischer Rollback bei Regression
+
+🔧 Java 25, Kotlin, Spring Boot 4, Kafka, PostgreSQL, Flyway, Testcontainers, k3s, Helm, Flux,
+Prometheus, Alertmanager, Terraform, GitHub Actions · *next:* Grafana, property-based testsuns
 
 ---
 
