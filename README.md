@@ -18,7 +18,6 @@ tests with Testcontainers.
 
 - **1B+ transfers**
 - **100K+** accounts · **30%** of transactions to 5 hot accounts
-- **200–800 transfers/s** around the clock, visitor spikes up to 2,000/s
 - **p50 110 ms / p99 400 ms** from acceptance to posting (24 h)
 - **99.99 %** availability · **99.997 %** posted within 3 s (30 days; SLO 99.9 % / 95 %)
 - **0 discrepancies**: every hourly reconciliation balanced through crashes and deploys
@@ -30,7 +29,6 @@ Java 25 · Spring Boot 4 · Kafka · PostgreSQL · Testcontainers · k3s · Helm
 
 - **Über 1 Bln. Überweisungen**
 - **100.000+ Konten** · 30 % der Überweisungen gehen an 5 Hot Accounts
-- **200–800 Überweisungen/s** rund um die Uhr, Lastspitzen durch Besucher bis 2.000/s
 - **p50 110 ms / p99 400 ms** von der Annahme bis zur Buchung (24 h)
 - **99,99 %** Verfügbarkeit · **99,997 %** innerhalb von 3 s gebucht (30 Tage; SLO 99,9 % / 95 %)
 - **0 Differenzen**: Jeder stündliche Abgleich ging auf, auch bei Abstürzen und Deployments
