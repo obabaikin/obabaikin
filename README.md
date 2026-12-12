@@ -16,7 +16,7 @@ tests with Testcontainers.
 
 **EN:** Event-driven double-entry ledger, running 24/7 under load since 16 Nov 2026.
 
-- **900M+ transfers**
+- **1B+ transfers**
 - **100K+** accounts · **30%** of transactions to 5 hot accounts
 - **200–800 transfers/s** around the clock, visitor spikes up to 2,000/s
 - **p50 110 ms / p99 400 ms** from acceptance to posting (24 h)
@@ -28,7 +28,7 @@ Java 25 · Spring Boot 4 · Kafka · PostgreSQL · Testcontainers · k3s · Helm
 
 **DE:** Ereignisgesteuertes Hauptbuch mit doppelter Buchführung, läuft seit dem 16. November 2026 rund um die Uhr unter Last.
 
-- **Über 900 Mio. Überweisungen**
+- **Über 1 Bln. Überweisungen**
 - **100.000+ Konten** · 30 % der Überweisungen gehen an 5 Hot Accounts
 - **200–800 Überweisungen/s** rund um die Uhr, Lastspitzen durch Besucher bis 2.000/s
 - **p50 110 ms / p99 400 ms** von der Annahme bis zur Buchung (24 h)
